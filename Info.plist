@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+<key>CFBundleExecutable</key><string>ClipNest</string>
+<key>CFBundleIdentifier</key><string>local.clipnest.mac</string>
+<key>CFBundleName</key><string>ClipNest</string>
+<key>CFBundleDisplayName</key><string>ClipNest</string>
+<key>CFBundleShortVersionString</key><string>0.2.0</string>
+<key>CFBundleVersion</key><string>3</string>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>LSMinimumSystemVersion</key><string>14.0</string>
+<key>NSHighResolutionCapable</key><true/>
+<key>NSHumanReadableCopyright</key><string>ClipNest — local development build</string>
+<key>CFBundleIconFile</key><string>AppIcon</string>
+<key>NSAppTransportSecurity</key><dict><key>NSAllowsArbitraryLoads</key><true/></dict>
+<key>CFBundleDocumentTypes</key><array><dict>
+<key>CFBundleTypeName</key><string>ClipNest project</string>
+<key>CFBundleTypeRole</key><string>Editor</string>
+<key>LSHandlerRank</key><string>Owner</string>
+<key>LSItemContentTypes</key><array><string>local.clipnest.project</string></array>
+</dict></array>
+<key>UTExportedTypeDeclarations</key><array><dict>
+<key>UTTypeIdentifier</key><string>local.clipnest.project</string>
+<key>UTTypeConformsTo</key><array><string>public.json</string></array>
+<key>UTTypeDescription</key><string>ClipNest project</string>
+<key>UTTypeTagSpecification</key><dict><key>public.filename-extension</key><array><string>clipnest</string></array></dict>
+</dict></array>
+</dict></plist>
